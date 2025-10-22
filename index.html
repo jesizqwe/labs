@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript лабораторные работы | Кирчук Александр</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>JavaScript лабораторные работы | Кирчук Александр</h1>
+        </div>
+
+        <div class="tasks-grid">
+            <!-- Задание 1 -->
+            <div class="task-card">
+                <div class="task-header">
+                    <div class="task-number">1</div>
+                    <h2 class="task-title">Работа с числами</h2>
+                </div>
+                
+                <div class="sub-task">
+                    <h4>1.1 Последняя цифра как английское слово</h4>
+                    <div class="input-group">
+                        <label>Введите целое число:</label>
+                        <input type="number" id="number1" placeholder="Например: 512, 1024, 12309">
+                    </div>
+                    <button onclick="getLastDigitWord()">Получить результат</button>
+                    <div class="result" id="result1"></div>
+                </div>
+
+                <div class="sub-task">
+                    <h4>1.2 Переворот цифр числа</h4>
+                    <div class="input-group">
+                        <label>Введите целое число:</label>
+                        <input type="number" id="number2" placeholder="Например: 256, 12345">
+                    </div>
+                    <button onclick="reverseDigits()">Получить результат</button>
+                    <div class="result" id="result2"></div>
+                </div>
+            </div>
+
+            <!-- Задание 2 -->
+            <div class="task-card">
+                <div class="task-header">
+                    <div class="task-number">2</div>
+                    <h2 class="task-title">Поиск в тексте</h2>
+                </div>
+                
+                <div class="input-group">
+                    <label>Введите текст:</label>
+                    <textarea id="textInput" rows="4" placeholder="Введите текст для поиска..."></textarea>
+                </div>
+                
+                <div class="input-group">
+                    <label>Введите слово для поиска:</label>
+                    <input type="text" id="wordInput" placeholder="Искомое слово">
+                </div>
+                
+                <button onclick="findWordOccurrencesUI()">Найти вхождения</button>
+                <div class="result" id="result3"></div>
+            </div>
+
+            <!-- Задание 3 -->
+            <div class="task-card">
+                <div class="task-header">
+                    <div class="task-number">3</div>
+                    <h2 class="task-title">Работа с массивами и объектами</h2>
+                </div>
+                
+                <div class="sub-task">
+                    <h4>3.1 Удаление элементов из массива</h4>
+                    <div class="code-example">
+                        Исходный массив: [1, 2, 1, 4, 1, 3, 4, 1, 111, 3, 2, 1, "1"]
+                    </div>
+                    <div class="input-group">
+                        <label>Значение для удаления:</label>
+                        <input type="text" id="removeValue" placeholder="Введите значение">
+                    </div>
+                    <button onclick="removeFromArray()">Удалить из массива</button>
+                    <div class="result" id="result4"></div>
+                </div>
+
+                <div class="sub-task">
+                    <h4>3.2 Проверка наличия свойства в объекте</h4>
+                    <div class="input-group">
+                        <label>JSON объекта:</label>
+                        <textarea id="objInput" rows="3" placeholder='{"name": "John", "age": 30, "city": "New York"}'></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label>Имя свойства:</label>
+                        <input type="text" id="propInput" placeholder="Например: name, age">
+                    </div>
+                    <button onclick="checkProperty()">Проверить свойство</button>
+                    <div class="result" id="result5"></div>
+                </div>
+            </div>
+
+            <!-- Задание 4 -->
+            <div class="task-card">
+                <div class="task-header">
+                    <div class="task-number">4</div>
+                    <h2 class="task-title">Работа с объектами</h2>
+                </div>
+                
+                <div class="sub-task">
+                    <h4>4.1 Поиск самого молодого человека</h4>
+                    <div class="input-group">
+                        <label>JSON массива лиц:</label>
+                        <textarea id="personsInput" rows="5" placeholder='[{"firstName": "Gosho", "lastName": "Petrov", "age": 32}, {"firstName": "Bay", "lastName": "Ivan", "age": 81}]'></textarea>
+                    </div>
+                    <button onclick="findYoungestPerson()">Найти самого молодого</button>
+                    <div class="result" id="result6"></div>
+                </div>
+
+                <div class="sub-task">
+                    <h4>4.2 Глубокая копия объекта</h4>
+                    <div class="input-group">
+                        <label>JSON объекта для копирования:</label>
+                        <textarea id="copyObjInput" rows="4" placeholder='{"user": {"name": "John", "hobbies": ["reading", "swimming"]}}'></textarea>
+                    </div>
+                    <button onclick="performDeepCopy()">Создать глубокую копию</button>
+                    <div class="result" id="result7"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Разработчик</h3>
+                <p>Кирчук Александр</p>
+            </div>
+            <div class="footer-section">
+                <h3>Gmail</h3>
+                <p>aleksandrkirchuk@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Github</h3>
+                <p>jesizqwe</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
