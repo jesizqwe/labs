@@ -163,7 +163,6 @@ function removeFromArray() {
     
     let value = removeValueInput.value.trim();
     
-    // Пробуем преобразовать в число, если возможно
     if (!isNaN(value) && value !== '') {
         value = Number(value);
     }
@@ -173,9 +172,9 @@ function removeFromArray() {
     
     arr.remove(value);
     
-    resultDiv.textContent = `✅ Исходный массив: [${originalArray.join(', ')}]\n` +
+    resultDiv.textContent = `✅ Исходный массив: ${JSON.stringify(originalArray)}\n` +
                           `🗑️ Удаляем значение: ${value}\n` +
-                          `📊 Результат: [${arr.join(', ')}]`;
+                          `📊 Результат: ${JSON.stringify(arr)}`;
 }
 
 // Задание 3.2
@@ -242,7 +241,7 @@ function performDeepCopy() {
     }
 }
 
-// Добавляем обработчики для клавиши Enter
+// Обработчики Enter
 document.querySelectorAll('input').forEach(input => {
     input.addEventListener('keypress', function(e) {
         if (e.key === 'Enter') {
